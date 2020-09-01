@@ -1,4 +1,4 @@
-**Meeting 1**     
+**Meeting 1 - 8/27**     
 In this meeting we decided to:
 * Use JavaFX for the login user interface.
 * Use JSON to store user information.
