@@ -2,6 +2,7 @@
 As a user of StraightShot, I want to put my username and password in to login.  
 **Priority: High**      
 **Core Feature**    
+
 **Sub-Stories:**   
 * As a user of StraightShot, I want my password to be protected.    
 * As a user of StraightShot, I want to stay logged in until I press the logout button.  
@@ -26,7 +27,9 @@ As a user of StraightShot, I want to be able to compose, edit, forward, and send
 **Priority: Medium**    
 **Core Feature**       
 
-As a user of StraightShot, I want to be able to search through my inbox.
+As a user of StraightShot, I want to be able to search through my inbox.    
+
+Task Breakdown
 
 ***
 ## **User Story 4: Email Attachments**  
