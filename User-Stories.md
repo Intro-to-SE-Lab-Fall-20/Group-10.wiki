@@ -1,6 +1,8 @@
 **User Story 1: Logging In**    
-As a user of StraightShot, I want to put my username and password in to login.    
-Sub-Stories:   
+As a user of StraightShot, I want to put my username and password in to login.  
+**Priority: High**      
+**Core Feature**    
+**Sub-Stories:**   
      - As a user of StraightShot, I want my password to be protected.    
      - As a user of StraightShot, I want to stay logged in until I press the logout button.     
 
