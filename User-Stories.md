@@ -30,8 +30,10 @@ As a user of StraightShot, I want to be able to compose, edit, forward, and send
 **Core Feature**     
 **Risk: High**       
 
-As a user of StraightShot, I want to be able to search through my inbox.    
-
+As a user of StraightShot, I want to be able to search through my inbox.       
+**SubStories:**     
+* As a user of StraightShot, I want to be able to find emails in my inbox by searching for a keyword/phrase. (Sprint 3)         
+  
 **Task Breakdown:**    
 * Use JavaMail to access the user's inbox and display it in a tableView     
 
@@ -41,7 +43,18 @@ As a user of StraightShot, I want to be able to search through my inbox.
 **Core Feature**      
 **Risk: High**      
 As a user of StraightShot, I want to be able to send attachments along with an email.       
+***
 ## **User Story 5: Interface Theme (Sprint 3)**     
 **Priority: Low**    
 **Risk: Low as it is not a core feature**     
-As a user of StraightShot, I want to be able to choose my theme for the interfaces.     
+As a user of StraightShot, I want to be able to choose my theme for the interfaces.    
+
+**Task Breakdown**      
+* Use a choicebox for users to choose between the given css styles      
+* Refresh the interface to show the chosen style      
+***
+## **User Story 6: Viewing Other Folders (Sprint 3)**
+As a user of StraightShot, I want to be able to not only view my inbox, but also other folders in my email.        
+
+**Task Breakdown**     
+* Use JavaMail to access the other folders found in the user's email
