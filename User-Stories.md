@@ -2,6 +2,7 @@
 As a user of StraightShot, I want to put my username and password in to login.  
 **Priority: High**      
 **Core Feature**    
+**Risk: High as it is a core feature**      
 
 **Sub-Stories:**   
 * As a user of StraightShot, I want my password to be protected.    
@@ -14,6 +15,7 @@ As a user of StraightShot, I want to put my username and password in to login.
 ## **User Story 2: User Interaction**    
 **Priority: High**     
 **Core Feature**   
+**Risk: High**     
   
 As a user of StraightShot, I want to be able to compose, edit, forward, and send an email to other users.   
    
@@ -25,7 +27,8 @@ As a user of StraightShot, I want to be able to compose, edit, forward, and send
 ***
 ## **User Story 3: Inbox Interactions**  
 **Priority: Medium**    
-**Core Feature**       
+**Core Feature**     
+**Risk: High**       
 
 As a user of StraightShot, I want to be able to search through my inbox.    
 
@@ -35,5 +38,6 @@ As a user of StraightShot, I want to be able to search through my inbox.
 ***
 ## **User Story 4: Email Attachments**  
 **Priority: High**    
-**Core Feature**       
+**Core Feature**      
+**Risk: High**      
 As a user of StraightShot, I want to be able to send attachments along with an email.
