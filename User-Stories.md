@@ -53,7 +53,9 @@ As a user of StraightShot, I want to be able to choose my theme for the interfac
 * Use a choicebox for users to choose between the given css styles      
 * Refresh the interface to show the chosen style      
 ***
-## **User Story 6: Viewing Other Folders (Sprint 3)**
+## **User Story 6: Viewing Other Folders (Sprint 3)**     
+**Priority: Low**     
+**Risk: Low**     
 As a user of StraightShot, I want to be able to not only view my inbox, but also other folders in my email.        
 
 **Task Breakdown**     
