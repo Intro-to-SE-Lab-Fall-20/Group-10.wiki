@@ -33,7 +33,7 @@ As a user of StraightShot, I want to be able to compose, edit, forward, and send
 As a user of StraightShot, I want to be able to search through my inbox.    
 
 **Task Breakdown:**    
-* Store user's emails in database and as user types the email they want to search, pull the emails that match.
+* Use JavaMail to access the user's inbox and display it in a tableView     
 
 ***
 ## **User Story 4: Email Attachments**  
