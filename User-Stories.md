@@ -40,4 +40,8 @@ As a user of StraightShot, I want to be able to search through my inbox.
 **Priority: High**    
 **Core Feature**      
 **Risk: High**      
-As a user of StraightShot, I want to be able to send attachments along with an email.
+As a user of StraightShot, I want to be able to send attachments along with an email.       
+## **User Story 5: Interface Theme (Sprint 3)**     
+**Priority: Low**    
+**Risk: Low as it is not a core feature**     
+As a user of StraightShot, I want to be able to choose my theme for the interfaces.     
