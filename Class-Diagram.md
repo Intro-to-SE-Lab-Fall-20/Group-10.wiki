@@ -1,0 +1,1 @@
+### A class diagram can be found in src/classDiagram
