@@ -62,9 +62,9 @@ As a user of StraightShot, I want to be able to not only view my inbox, but also
 **Task Breakdown**     
 * Use JavaMail to access the other folders found in the user's email
 ***
-## **User Story 7: Format Messaging (Sprint 4)**       
-**Priority: Low**
-**Risk: Low**
+## **User Story 7: Format Messaging (Sprint 4)**          
+**Priority: Low**        
+**Risk: Low**        
 As a user of StraightShot, I want to be able to format (bold, italicize, etc.) my email content.     
       
 **Task Breakdown**
