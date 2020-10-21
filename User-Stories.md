@@ -45,6 +45,7 @@ As a user of StraightShot, I want to be able to search through my inbox.
 As a user of StraightShot, I want to be able to send attachments along with an email.       
 ***
 ## **User Story 5: Interface Theme (Sprint 3)**     
+- This feature was not able to be implemented in Sprint 3 due to its difficulty.      
 **Priority: Low**    
 **Risk: Low as it is not a core feature**     
 As a user of StraightShot, I want to be able to choose my theme for the interfaces.    
@@ -60,3 +61,11 @@ As a user of StraightShot, I want to be able to not only view my inbox, but also
 
 **Task Breakdown**     
 * Use JavaMail to access the other folders found in the user's email
+***
+## **User Story 7: Format Messaging (Sprint 4)**       
+**Priority: Low**
+**Risk: Low**
+As a user of StraightShot, I want to be able to format (bold, italicize, etc.) my email content.     
+      
+**Task Breakdown**
+* Allow the text area to support HTML
