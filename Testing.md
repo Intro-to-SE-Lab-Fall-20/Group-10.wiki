@@ -1,3 +1,6 @@
+### Testing Strategy     
+We did unit testing on our application. For this reason each component that contributes to the final application has a test associated with it.  
+***
 ### Testing with TestFX library      
 To use/run the tests found in the tests directory in our project, make sure the libraries listed in this article are included in your intellij project.     
 To get to the libraries:       
