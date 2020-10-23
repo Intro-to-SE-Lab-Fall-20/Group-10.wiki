@@ -1,0 +1,8 @@
+### Testing with TestFX library      
+To use/run the tests found in the tests directory in our project, make sure the libraries listed in this article are included in your intellij project.     
+To get to the libraries:       
+1. right click on project name      
+2. scroll down to "open module settings" and click on it       
+3. click libraries from left column     
+4. click the big plus sign (not in the Jars library) and select "from maven"    
+5. import libraries found in article above      
