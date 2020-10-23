@@ -13,3 +13,16 @@ In this meeting we just checked to make sure everything was correct for Sprint 1
 **Meeting 3 - 9/21**        
 * In this meeting it was decided that storing a user's emails into a database was not the way to go about displaying the user's inbox.     
 * All code was transferred from JavaFX to FXML that uses controllers and .fxml files for formatting GUIs.     
+***
+**Meeting 4 (Sprint 3) - 10/14**     
+* In this meeting we discussed how we were going to incorporate the user stories we had assigned for sprint 3       
+* We went through our code and fixed it up so it would be neater     
+* Discussed who was doing what for this sprint      
+             -  Nathan: Focus on the overall running of the application     
+             - Mallory: Focus on the testing of the application     
+*** 
+**Meeting 5 (Sprint 3) - 10/19**
+* In this meeting we decided that user story 5 was too difficult for us to implement      
+       - User story 5 was of low priority and not a requirement to the client
+* We went through our test plan document
+
