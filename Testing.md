@@ -3,6 +3,7 @@ We did unit testing on our application. For this reason each component that cont
 ***
 ### Testing with TestFX library      
 To use/run the tests found in the tests directory in our project, make sure the libraries listed in this article are included in your intellij project.     
+[TestFX Description/Help and Libraries](https://medium.com/information-and-technology/test-driven-development-in-javafx-with-testfx-66a84cd561e0)      
 To get to the libraries:       
 1. right click on project name      
 2. scroll down to "open module settings" and click on it       
