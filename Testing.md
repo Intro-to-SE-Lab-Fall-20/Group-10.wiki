@@ -9,4 +9,4 @@ To get to the libraries:
 2. scroll down to "open module settings" and click on it       
 3. click libraries from left column     
 4. click the big plus sign (not in the Jars library) and select "from maven"    
-5. import libraries found in article above      
+5. import libraries found in article above (the most recent versions - not the versions listen in the article)        
